@@ -1,0 +1,17 @@
+{
+  "name": "saffron-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for the Saffron Grill landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "saffron_wasm_bg.wasm",
+    "saffron_wasm.js",
+    "saffron_wasm.d.ts"
+  ],
+  "main": "saffron_wasm.js",
+  "types": "saffron_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
